@@ -1,0 +1,16 @@
+{
+  "name": "alertify-frontend",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "^18.2.0",
+    "next": "^13.5.0",
+    "firebase": "^9.23.0",
+    "axios": "^1.5.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}
+
